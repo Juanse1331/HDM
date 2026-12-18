@@ -1,0 +1,24 @@
+/* Design tokens HDM SAS — tomados del Figma (wireframes 11-13) */
+:root {
+  --orange: #ff7e00;
+  --green: #00af2d;
+  --green-dark: #006d1c;
+  --green-text: #01af33;
+  --mint: #dffde8;
+  --mint-2: #8de8a3;
+  --gray: #5b5757;
+  --line: #00af2d;
+  --white: #fff;
+
+  --font-display: "Jost", "Futura", "Century Gothic", sans-serif;   /* Futura en el diseño */
+  --font-ui: Arial, Helvetica, sans-serif;
+  --font-data: "Afacad Flux", "Afacad", sans-serif;
+  --font-name: "Baloo Bhai 2", "Baloo Bhai", sans-serif;
+
+  --container: 1200px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --r-sm: 12px;
+  --r-md: 18px;
+  --r-lg: 28px;
+  --shadow: 0 4px 4px rgb(0 0 0 / .25);
+}

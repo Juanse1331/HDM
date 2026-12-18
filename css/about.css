@@ -1,0 +1,22 @@
+.hero--sm .hero__inner{min-height:clamp(180px,24vw,330px)}
+.hero--sm img{width:min(420px,70%)}
+.about{padding-block:56px 48px;max-width:960px}
+.about__text{font:500 clamp(1.05rem,1.6vw,1.35rem)/1.7 var(--font-display);color:#222;margin-bottom:1.1em}
+.mv{background:var(--green);color:#fff;position:relative;border-radius:var(--r-lg)}
+.mv__inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:40px;padding-block:56px}
+.mv h2{font:800 clamp(1.6rem,3vw,2.25rem) var(--font-display);text-transform:uppercase;color:#fff;margin-bottom:16px}
+.mv p{font:500 clamp(1rem,1.5vw,1.25rem)/1.7 var(--font-display);margin:0}
+.mv__col--right{text-align:right}
+.mv__logo{width:clamp(180px,22vw,300px);aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgb(0 60 20 / .35)}
+.mv__logo img{width:34%;height:auto}
+@media (max-width:860px){.mv__inner{grid-template-columns:1fr;text-align:center}.mv__col--right{text-align:center}.mv__logo{margin:0 auto;order:-1;width:170px}}
+.values{padding-block:64px 72px}
+.values__list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;list-style:none;margin:0 0 48px;padding:0;text-align:center}
+.values__circle{width:151px;height:151px;border-radius:50%;background:var(--mint);display:grid;place-items:center;margin:0 auto 16px;transition:transform .25s,background .25s}
+.values__list li:hover .values__circle{transform:translateY(-4px);background:var(--mint-2)}
+.values__circle svg{width:56px;stroke:var(--green);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.values__list h3{font:800 1.1rem var(--font-display);color:var(--green-dark);text-transform:uppercase;margin-bottom:6px}
+.values__list p{margin:0 auto;max-width:24ch;font-size:.95rem}
+.values__photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.values__photo{position:relative;aspect-ratio:500/308;border:2px solid var(--green);border-radius:var(--r-lg);background:#fff;display:grid;place-items:center;overflow:hidden}
+.values__photo img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain}

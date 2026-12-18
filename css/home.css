@@ -1,0 +1,5 @@
+.hero{border-bottom:1px solid #cfcfcf;border-radius:0 0 var(--r-lg) var(--r-lg);background:#fff var(--hero-image,none) center/cover}
+.hero__inner{display:grid;place-items:center;min-height:clamp(220px,34vw,500px);padding:32px var(--gutter)}
+.hero img{width:min(520px,80%);height:auto}
+.services{padding-block:56px 64px}
+.services__lead{text-align:center;max-width:560px;margin:-12px auto 36px}
